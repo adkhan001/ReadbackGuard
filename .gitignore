@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/incidents.json
+eval/results.json
+.env
+*.whisper_cache/
