@@ -5,3 +5,4 @@ data/incidents.json
 eval/results.json
 .env
 *.whisper_cache/
+data/raw_audio/*.wav
