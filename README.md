@@ -93,7 +93,7 @@ via ngrok.
 
 ## Evaluation results (text-only baseline, no ASR)
 
-From `eval/results.json` on the included 40-sample synthetic set:
+The evaluation script writes `eval/results.json` when run. The baseline figures below refer to the 40-sample synthetic set:
 
 | Metric | Value |
 |---|---|
