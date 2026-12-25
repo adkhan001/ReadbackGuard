@@ -3,3 +3,5 @@ streamlit>=1.30
 pydub>=0.25
 jiwer>=3.0
 python-dotenv>=1.0
+plotly>=5.20
+streamlit-autorefresh>=1.0
